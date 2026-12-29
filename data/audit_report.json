@@ -1,0 +1,301 @@
+{
+  "checked_by_calculation": [
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.004332751314704541,
+      "flagged": true,
+      "id": "AUD-01",
+      "locator": "Eq. (23), p. 6 PNG inspected",
+      "note": "Assuming x_3 = Re(Omega_31^2) = 0 underestimates the true 3-RHN maximum; explicit SO(3,C) witness at (m1, m_tilde_1)=(0.05, 0.055) eV exceeds Eq. (23) by >37%.",
+      "rel_diff": 0.3750377426681147,
+      "rel_diff_pct": 37.50377426681147,
+      "source": "arXiv:hep-ph/0302092v2 (BDP 2003)",
+      "stated_value": 0.00315100537262148,
+      "tolerance_rel": 0.05,
+      "unit": "eV (eps_1 / C_DI)"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 3.8054025843064556,
+      "flagged": true,
+      "id": "AUD-02",
+      "locator": "p. 37 Footnote 4 PNG inspected",
+      "note": "Footnote 4 states Eq. (144) approximates the QD maximum 'within about 20%' (ratio <= 1.20); near t -> m_1^+, exact/Eq.(144) -> m_3/sqrt(m_3^2-m_1^2), diverging past 4x at m_1=0.20 eV.",
+      "rel_diff": 2.17116882025538,
+      "rel_diff_pct": 217.116882025538,
+      "source": "arXiv:hep-ph/0401240 (BDP Ann. Phys. 2005)",
+      "stated_value": 1.2,
+      "tolerance_rel": 0.05,
+      "unit": "ratio exact/Eq.(144)"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.03831210828939534,
+      "flagged": false,
+      "id": "AUD-03",
+      "locator": "Eq. (23), p. 11",
+      "note": "Exact algebraic equivalence confirmed to 80 dps in Arb between Dutta's quartic discriminant root k_2 and #1892's 2*sqrt(H(w))/t.",
+      "rel_diff": 0.0,
+      "rel_diff_pct": 0.0,
+      "source": "arXiv:2609.20033v1 (Dutta 2026)",
+      "stated_value": 0.03831210828939534,
+      "tolerance_rel": 1e-12,
+      "unit": "eV (eps_1 / C_DI)"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.02063201917611621,
+      "flagged": false,
+      "id": "AUD-04",
+      "locator": "Eq. (15), p. 8 (vs exact ODE)",
+      "note": "Compares Dutta Eq. (15) fit (which includes Delta L=1 scatterings & thermal corrections from Giudice et al.) against pure inverse-decay+Delta L=2 ODE at m_tilde_1 = 0.015 eV.",
+      "rel_diff": 0.040497233929556176,
+      "rel_diff_pct": 4.049723392955618,
+      "source": "arXiv:2609.20033v1 (Dutta 2026)",
+      "stated_value": 0.021502824072735887,
+      "tolerance_rel": 0.05,
+      "unit": "dimensionless efficiency kappa_f"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 76192270652.40897,
+      "flagged": true,
+      "id": "AUD-05",
+      "locator": "Fig. 2 & Eq. (26), pp. 14-15 PNG inspected",
+      "note": "Unflavored Eq. (8)/(26) requires T ~ M_1 > 10^12 GeV; the minimum of the 2-RHN NO curve drops well below 10^12 GeV into the two-flavor (tau vs e+mu) regime.",
+      "rel_diff": 0.923807729347591,
+      "rel_diff_pct": 92.38077293475911,
+      "source": "arXiv:2609.20033v1 (Dutta 2026)",
+      "stated_value": 1000000000000.0,
+      "tolerance_rel": 0.05,
+      "unit": "GeV (threshold 10^12 GeV)"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 49409383651.30972,
+      "flagged": true,
+      "id": "AUD-06",
+      "locator": "Sec. V, p. 14 PNG inspected",
+      "note": "Dutta's unflavored estimate finds M_1^min >= 10^14 GeV for 2-RHN IO; exact two-flavor NuFIT 7.0 Boltzmann kinetics reopen viable 2-RHN IO leptogenesis orders of magnitude below 10^14 GeV.",
+      "rel_diff": 0.9995059061634869,
+      "rel_diff_pct": 99.95059061634869,
+      "source": "arXiv:2609.20033v1 (Dutta 2026)",
+      "stated_value": 100000000000000.0,
+      "tolerance_rel": 0.1,
+      "unit": "GeV"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.00957719291733175,
+      "flagged": false,
+      "id": "AUD-07",
+      "locator": "Eq. (8), p. 6",
+      "note": "Exact (3/4)*(28/79)/(2387/86) = 0.00957369, matching 0.96e-2 to 0.27% (f = 2387/86 = 108.5/(43/11) includes N_1 dof).",
+      "rel_diff": 0.00237573777794257,
+      "rel_diff_pct": 0.23757377779425698,
+      "source": "arXiv:2609.20033v1 (Dutta 2026)",
+      "stated_value": 0.0096,
+      "tolerance_rel": 0.01,
+      "unit": "dimensionless"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.011477702012533474,
+      "flagged": true,
+      "id": "AUD-08",
+      "locator": "Eq. (17), p. 4",
+      "note": "SM symmetric-phase 0.01298 matches 0.013 to 0.14%, but adding the singlet S + 2 RHNs (g_*S=111.25) and broken-phase sphaleron decoupling c_sph=12/37 shifts the coefficient down by >11%.",
+      "rel_diff": 0.11709984518973277,
+      "rel_diff_pct": 11.709984518973277,
+      "source": "arXiv:2504.07819 (Liu & Wu, PRD 114, 2026; settled[0])",
+      "stated_value": 0.013,
+      "tolerance_rel": 0.05,
+      "unit": "dimensionless eta_B/N_{B-L}"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.3711530166916097,
+      "flagged": false,
+      "id": "AUD-09",
+      "locator": "Certified example (M2/M1=2)",
+      "note": "Independent 80-dps Arb check reproduces #1900's r(x=4) and radial missing-midpoint gap > 0.09603.",
+      "rel_diff": 4.337058547333599e-12,
+      "rel_diff_pct": 4.337058547333599e-10,
+      "source": "OpenRSI #1900 (Zhang & Cui 2026)",
+      "stated_value": 0.37115301669,
+      "tolerance_rel": 1e-09,
+      "unit": "dimensionless r = h_DNN/g_DNN"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.0023430842544641993,
+      "flagged": true,
+      "id": "AUD-10",
+      "locator": "Eq. (23) vs fixed-PMNS NuFIT 7.0 (NO, e)",
+      "note": "Because |U_e3|^2 = 0.02240 in NuFIT 7.0, fixed-PMNS 2-RHN NO suppresses |eps_e| far below the PMNS-independent Abada ceiling b*sqrt(p_e).",
+      "rel_diff": 0.8734812486391913,
+      "rel_diff_pct": 87.34812486391913,
+      "source": "arXiv:hep-ph/0605281 (Abada et al. 2006)",
+      "stated_value": 0.018519659965518815,
+      "tolerance_rel": 0.1,
+      "unit": "eV (|eps_e|/C_DI)"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.4260869565217391,
+      "flagged": false,
+      "id": "AUD-11",
+      "locator": "Eq. (31), 2-flavor C^l_{aa} (t,b,tau in eq)",
+      "note": "Exact SymPy chemical-equilibrium derivation reproduces NNRR Eqs. (31)-(33) identically and confirms Onsager reciprocity C_eff == C_eff^T > 0.",
+      "rel_diff": 0.0,
+      "rel_diff_pct": 0.0,
+      "source": "arXiv:hep-ph/0601084 (NNRR 2006)",
+      "stated_value": 0.4260869565217391,
+      "tolerance_rel": 1e-12,
+      "unit": "dimensionless rational"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 0.8521739130434782,
+      "flagged": true,
+      "id": "AUD-11b",
+      "locator": "Eq. (56), 2-flavor -A_{22} = 417/589 vs 2*C^l_NNRR(31)",
+      "note": "Abada Eq. (56) uses a different 2-flavor Yukawa/spectator closure (417/589 = 0.7080 vs NNRR Eq. (31) 196/230 = 0.8522, -16.9%); Eq. (54) 151/179 matches NNRR Eq. (32) identically.",
+      "rel_diff": 0.20367010739234692,
+      "rel_diff_pct": 20.367010739234694,
+      "source": "arXiv:hep-ph/0605281 (Abada et al. 2006)",
+      "stated_value": 0.7079796264855688,
+      "tolerance_rel": 0.05,
+      "unit": "dimensionless doublet convention"
+    },
+    {
+      "category": "checked_by_calculation",
+      "computed_value": 6.190139999999999e-10,
+      "flagged": true,
+      "id": "AUD-12",
+      "locator": "Abstract Omega_b h^2 (0.0226 vs 0.0224)",
+      "note": "ACT DR6+Planck+DESI Omega_b h^2 = 0.0226 +/- 0.0001 shifts eta_B upward by +0.89% relative to Planck 2018 (0.0224 +/- 0.0001), tightening M_1^min by ~0.9%.",
+      "rel_diff": 0.008928571428571173,
+      "rel_diff_pct": 0.8928571428571173,
+      "source": "arXiv:2503.14452 (ACT DR6) vs arXiv:1807.06209 (Planck 2018)",
+      "stated_value": 6.135360000000001e-10,
+      "tolerance_rel": 0.005,
+      "unit": "eta_B"
+    }
+  ],
+  "checked_by_calculation_count": 13,
+  "flagged_count": 8,
+  "manual_reading_only": [
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-01",
+      "note": "Card source 1: Snowmass 2021 Energy Frontier Report (abstract & metadata verified, HTTP 200).",
+      "source": "arXiv:2211.11084"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-02",
+      "note": "Card source 2: van de Vis, de Vries, Postma, PPNP 150 (2026) 104244, 'Bubble trouble: A review on electroweak baryogenesis' (pp. 1-3, 55-59 read; confirms VIA leading-order cancellation and open EWBG problems).",
+      "source": "inspirehep 41dd6153 / doi:10.1016/j.ppnp.2026.104244"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-03",
+      "note": "NuFIT 7.0 (16 Dec 2026): Table 2 PNG visually inspected for ATM-IC23 (Delta chi^2_IO = 5.0) and ATM-tables (Delta chi^2_IO = 14.2) best fits and 3-sigma ranges.",
+      "source": "arXiv:2612.27390v1"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-04",
+      "note": "Spalding (21 Sep 2026): singlet-scalar assisted three-flavored hierarchical leptogenesis (abstract & TOC read).",
+      "source": "arXiv:2609.24990v1"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-05",
+      "note": "Alonso, Dimakou, Khoze (11 Dec 2026): 'No baryogenesis from Callan-Rubakov processes in the Standard Model' (pp. 1-3 read; Sakharov-III no-go exemplar).",
+      "source": "arXiv:2612.18980v1"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-06",
+      "note": "Zhang & Zhao (22 Dec 2026): residual CP symmetry low-scale leptogenesis (pp. 1-3 read).",
+      "source": "arXiv:2612.36841v2"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-07",
+      "note": "Xu & Zhao (28 Dec 2026): highly decoupled RHN for flavored and wash-in leptogenesis (pp. 1-3 read).",
+      "source": "arXiv:2612.44762v1"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-08",
+      "note": "Accepted Grade-B PC-112 submission: sharp free-U joint flavored CP support function and fixed-angle ellipsoid.",
+      "source": "OpenRSI #1892 (Bo Chen, 16 Dec 2026)"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-09",
+      "note": "Davidson, Nardi, Nir (Phys. Rept. 466, 2008): Eqs. (5.10), (5.13)-(5.14) verified from PDF text.",
+      "source": "arXiv:0802.2962"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-10",
+      "note": "Casas & Ibarra (2001): complex orthogonal R parameterization (HTTP 200).",
+      "source": "arXiv:hep-ph/0103065"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-11",
+      "note": "Davidson & Ibarra (2002): classic global bound |eps_1| <= 3 M_1 (m_3-m_1)/(16 pi v^2) (HTTP 200).",
+      "source": "arXiv:hep-ph/0202239"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-12",
+      "note": "Pilaftsis & Underwood (2004): width-regulated resonant self-energy formalism (HTTP 200).",
+      "source": "arXiv:hep-ph/0309342"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-13",
+      "note": "Hambye et al. (2004): cited as Ref. [32] in BDP 2004 pointing out x_3 != 0 correction (verified from 0401240 bib PDF).",
+      "source": "arXiv:hep-ph/0312203"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-14",
+      "note": "Covi, Roulet, Vissani (1996): one-loop CP decay asymmetry convention (HTTP 200).",
+      "source": "arXiv:hep-ph/9605319"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-15",
+      "note": "Fukugita & Yanagida (1986), Phys. Lett. B 174, 45-47 (Crossref verified).",
+      "source": "doi:10.1016/0370-2693(86)91126-3"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-16",
+      "note": "Harvey & Turner (1990), Phys. Rev. D 42, 3344-3349 (Crossref verified).",
+      "source": "doi:10.1103/PhysRevD.42.3344"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-17",
+      "note": "Liu & Wu (2026), Phys. Rev. D 114 (Crossref & SCOAP3 111181 verified; same paper as arXiv:2504.07819).",
+      "source": "doi:10.1103/69vn-4p32"
+    },
+    {
+      "category": "manual_reading_only",
+      "id": "MAN-18",
+      "note": "Nardi, Nir, Roulet, Racker (2006): Eq. (33) verified directly from PDF text.",
+      "source": "arXiv:hep-ph/0601084"
+    }
+  ],
+  "manual_reading_only_count": 18,
+  "problem": "PC-112",
+  "schema": "pc-audit/1"
+}

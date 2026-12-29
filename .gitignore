@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.pdf
+*.tex
+scripts/crosscheck_bin
+build/
+.DS_Store
